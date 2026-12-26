@@ -4,9 +4,9 @@
     "start_url": "https://slashdoom.com/",
     "icons": [
         {
-            "src": "/img/_logo.svg",
+            "src": "/img/favicon.svg",
             "type": "image/svg+xml",
-            "sizes": "512x512"
+            "sizes": "any"
         },
         {
             "src": "/img/android-chrome-192x192.png",
