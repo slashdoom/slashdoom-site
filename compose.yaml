@@ -11,6 +11,19 @@ services:
     environment:
       - "TZ=America/Denver"
 
+  bump:
+    image: klakegg/hugo:ext-alpine
+    entrypoint: ""
+    profiles: ["tools"]
+    command: >
+      sh -c "hugo mod get -u github.com/slashdoom/slashdoom-theme github.com/slashdoom/slashdoom-content &&
+             hugo mod tidy &&
+             grep slashdoom go.mod"
+    volumes:
+      - "./src:/src"
+    environment:
+      - "HUGO_ENVIRONMENT=production"
+
   serve:
     image: klakegg/hugo:ext-alpine
     entrypoint: ""
