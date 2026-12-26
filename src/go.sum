@@ -2,5 +2,5 @@ github.com/ionic-team/ionicons v8.1.1+incompatible h1:ck54OAUjkWsJ8ELWYhDc+MJc3h
 github.com/ionic-team/ionicons v8.1.1+incompatible/go.mod h1:3Q2+G3GjYWiyNemHI1VsYsxZxJ2aHVYOq7R+Qd72D2Y=
 github.com/slashdoom/slashdoom-content v0.0.0-20261226013153-457db71b5651 h1:SLKzCL6l2Y3Y+Ol4YzW2rGTMPyBtKI8IPeABsUQ85l4=
 github.com/slashdoom/slashdoom-content v0.0.0-20261226013153-457db71b5651/go.mod h1:xfB9efzD/127cgyzoX3bgPptTfmbcuQJeR9+5C3/0oE=
-github.com/slashdoom/slashdoom-theme v0.0.0-20261226003827-94197bca6612 h1:3mI2yZ4tItcYI1Ux8/Kkc99zsU+EeesPZyNBpvF/a9I=
-github.com/slashdoom/slashdoom-theme v0.0.0-20261226003827-94197bca6612/go.mod h1:JHahzf6iuhjeZ2+8eRD2imocqKohBm7JRvkgLVARHxk=
+github.com/slashdoom/slashdoom-theme v0.0.0-20261226015726-338e488bea7d h1:UQ7kig6mMOrKzBD9KRu5c8OV8tphDx1n8KSeVmQjjlQ=
+github.com/slashdoom/slashdoom-theme v0.0.0-20261226015726-338e488bea7d/go.mod h1:JHahzf6iuhjeZ2+8eRD2imocqKohBm7JRvkgLVARHxk=
