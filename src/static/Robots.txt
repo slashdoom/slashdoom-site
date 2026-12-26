@@ -1,3 +1,0 @@
-User-agent: *
-Disallow: 
-Sitemap: https://slashdoom.com/sitemap.xml

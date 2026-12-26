@@ -1,17 +1,11 @@
-version: "3.4"
-
 services:
 
   build:
     image: klakegg/hugo:ext-alpine
     entrypoint: ""
     command: >
-      sh -c "rm -f go.mod &&
-             rm -f go.sum &&
-             hugo mod init dummy-mod &&
-             hugo mod tidy &&
-             hugo mod get -u &&
-             hugo --environment='production'"      
+      sh -c "hugo mod get &&
+             hugo --environment='production'"
     volumes:
       - "./src:/src"
     environment:
@@ -21,8 +15,8 @@ services:
     image: klakegg/hugo:ext-alpine
     entrypoint: ""
     command: >
-      ash -c "hugo mod get -u &&
-              hugo server --environment='development' --baseURL '' --disableFastRender"      
+      ash -c "hugo mod get &&
+              hugo server --environment='development' --bind 0.0.0.0 --disableFastRender --poll 700ms"
     environment:
       - "TZ=America/Denver"
     volumes:
